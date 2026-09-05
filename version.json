@@ -1,13 +1,13 @@
 {
-  "version": "1.0.0",
-  "releaseDate": "2026-08-27",
-  "title": "FBFarm Release v1.0.0",
+  "version": "1.0.3",
+  "releaseDate": "2026-09-05",
+  "title": "JZ FB FARM Major Release v1.0.3",
   "changelog": [
-    "Initial Stable Portable Release",
-    "Auto-Registration with multi-device support",
-    "Device Profile Spoofing and Session Recovery",
-    "In-App Automatic Updater"
+    "Branding updated to JZ FB FARM",
+    "Gemini Vision AI Captcha Solving enabled",
+    "In-place auto updater integrated",
+    "Fast Smart Contact Removal optimization"
   ],
-  "downloadUrl": "https://github.com/MJazlanKhan/JZ-FB-FARM-RELEASES/releases/latest/download/FBFarm_Portable.exe",
+  "downloadUrl": "https://github.com/MJazlanKhan/JZ-FB-FARM-RELEASES/releases/download/v1.0.3/FBFarm_Portable.exe",
   "mandatory": false
 }
