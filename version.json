@@ -1,13 +1,7 @@
 {
-  "version": "1.0.3",
-  "releaseDate": "2026-09-05",
-  "title": "JZ FB FARM Major Release v1.0.3",
-  "changelog": [
-    "Branding updated to JZ FB FARM",
-    "Gemini Vision AI Captcha Solving enabled",
-    "In-place auto updater integrated",
-    "Fast Smart Contact Removal optimization"
-  ],
-  "downloadUrl": "https://github.com/MJazlanKhan/JZ-FB-FARM-RELEASES/releases/download/v1.0.3/FBFarm_Portable.exe",
-  "mandatory": false
+  "signed_update": {
+    "key_id": "jz-farm-update-v1",
+    "payload": "eyJraW5kIjoidXBkYXRlIiwic29mdHdhcmVOYW1lIjoiSlogRkFSTSIsInZlcnNpb24iOiIxLjAuMSIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL01KYXpsYW5LaGFuL0paLUZCLUZBUk0tUkVMRUFTRVMvcmVsZWFzZXMvZG93bmxvYWQvdjEuMC4xL0paX0ZBUk1fUG9ydGFibGUuZXhlIiwic2hhMjU2IjoiNmNmN2EzZTZjYmMzMzIyNTM5MWZmNDMyMmM0N2I4OTg1OTg4YzFhNjlkYjJlZjQxMTdlZjY0NThkMTI4MjEzOCIsInNpemUiOjI4NTgyNTcwMSwiZXhwaXJlc19hdCI6MTgwNDM1NDYwNiwicmVsZWFzZURhdGUiOiIyMDI2LTEyLTA2IiwidGl0bGUiOiJKWiBGQVJNIFJlbGVhc2UgdjEuMC4xIiwiY2hhbmdlbG9nIjpbIkluaXRpYWwgU3RhYmxlIFBvcnRhYmxlIFJlbGVhc2UiLCJBdXRvLVJlZ2lzdHJhdGlvbiB3aXRoIG11bHRpLWRldmljZSBzdXBwb3J0IiwiRGV2aWNlIFByb2ZpbGUgU3Bvb2ZpbmcgJiBTZXNzaW9uIFJlY292ZXJ5Il0sIm1hbmRhdG9yeSI6ZmFsc2V9",
+    "signature": "CDFwLQT1l6A49smqdJNJxQtaC6lHKLOZNgM8AjbbaLTUsesQgEnwEUSZ-hkr3uzkfHPFjw4j3O59pR_R7Q7nAA"
+  }
 }
